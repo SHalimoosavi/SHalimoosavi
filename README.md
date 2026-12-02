@@ -108,6 +108,8 @@ The selection below is based on repository evidence: a README, tests or a test d
 | **[SYJ-OS](https://github.com/SHalimoosavi/SYJ-OS)** | A browser-based virtual-device simulator prototype for exploring device interface and system concepts; it is not a standalone operating system or hardware emulator. | TypeScript, Vite, React | v0.1.0 prototype · [Repository](https://github.com/SHalimoosavi/SYJ-OS) |
 | **[SYJ-LLM](https://github.com/SHalimoosavi/SYJ-LLM)** | A C++17 offline-first LLM runtime built around llama.cpp and GGUF, with a local model registry, memory-aware execution, CLI workflows and an optional localhost API foundation. | C++17, CMake, llama.cpp | Phase 5 — Fine-Tuning Pipeline; later Studio, remote access and platform packaging remain unimplemented · [Repository](https://github.com/SHalimoosavi/SYJ-LLM) |
 
+- [CLAUDE CODE TERMUX: troubleshooting guides and documentation for Claude Code workflows on Android](https://shalimoosavi.github.io/CLAUDE-TERMUX/)
+
 ## Project Explorer
 
 Browse the full [public repository catalog](https://github.com/SHalimoosavi?tab=repositories). The categories below link to representative repositories rather than relying on broad search queries that may return inconsistent results.
