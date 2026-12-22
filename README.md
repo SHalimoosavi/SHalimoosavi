@@ -28,7 +28,7 @@ Syed Ali Hasan Moosavi is the Founder and Managing Director of **SAYANJALI NEXUS
 - **Portfolio:** [Engineering portfolio](https://shalimoosavi.github.io/moosavi/)
 - **Company:** [SAYANJALI NEXUS PRIVATE LIMITED](https://shalimoosavi.github.io/SAYANJALI_NEXUS/)
 - **Code:** [github.com/SHalimoosavi](https://github.com/SHalimoosavi)
-- **Contact:** [cto@sayanjalinexus.com](mailto:cto@sayanjalinexus.com)
+- **Contact:** [shalimoosavi@gmail.com](mailto:shalimoosavi@gmail.com)
 
 ## Highlights
 
